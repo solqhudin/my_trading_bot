@@ -1,0 +1,6 @@
+# requirements.txt
+iqoptionapi
+pandas
+pandas_ta
+python-dotenv
+numpy
